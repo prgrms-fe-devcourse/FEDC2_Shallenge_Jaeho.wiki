@@ -43,6 +43,8 @@
 
 # eslint
 
+- "import/order"를 사용하여 import문 정렬
+
 ## git hooks
 
 - huksy를 사용하여 git hooks를 적용했습니다.
