@@ -42,18 +42,9 @@
 ```
 
 # eslint
-```
-"extends": [
-    "plugin:import/typescript",
-    "plugin:import/recommended",
-    "eslint:recommended",
-    "plugin:@typescript-eslint/eslint-recommended",
-    "plugin:@typescript-eslint/recommended",
-    "plugin:@typescript-eslint/recommended-requiring-type-checking",
-    "plugin:prettier/recommended"
-  ],
-```
 - "import/order"를 사용하여 import문 정렬
+- "recommand" 규칙 사용
+- "typescript" tslint
 
 ## git hooks
 
