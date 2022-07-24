@@ -29,3 +29,14 @@
 # eslint
 
 ## git hooks
+
+- huksy를 사용하여 git hooks를 적용했습니다.
+- lint-staged를 사용해 staging 상태의 파일을 lint,포매팅을 했습니다.
+```
+  "lint-staged": {
+    "*.{ts,tsx}": [
+      "prettier --write",
+      "eslint --fix"
+    ]
+  }
+```
